@@ -2,7 +2,7 @@
 
 ## About Me
 
-**Freelance graphic designer** and graduate student interested in sports media, digital content, and web design.
+**Freelance graphic designer**, video editor, and graduate student interested in sports media, digital content, and web design.
 
 - BFA in Graphic Design
 - Currently studying Graphic Information Technology
