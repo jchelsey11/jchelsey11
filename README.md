@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi, I'm Jacob
 
-<!--
-**jchelsey11/jchelsey11** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
 
-Here are some ideas to get you started:
+**Freelance graphic designer** and graduate student interested in sports media, digital content, and web design.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- BFA in Graphic Design
+- Currently studying Graphic Information Technology
+- Interested in sports design, storytelling, and social-first content
+- Learning HTML, CSS, and web development
+
+## My Work
+
+[Portfolio](https://example.com)
+
+---
+
+## Skills
+
+- Photoshop
+- Illustrator
+- InDesign
+- Premiere Pro
+- After Effects
+- Figma
