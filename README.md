@@ -1,3 +1,5 @@
+<img width="1200" height="300" alt="Banner" src="https://github.com/user-attachments/assets/a7ba8ff1-494b-47ef-b3e1-8515771c9c90" />
+
 # Hi, I'm Jacob
 
 ## About Me
