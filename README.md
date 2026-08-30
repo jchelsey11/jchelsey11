@@ -11,7 +11,7 @@
 
 ## My Work
 
-[Portfolio](jacobchelsey.myportfolio.com)
+[Portfolio](https://jacobchelsey.myportfolio.com/)
 
 ---
 
